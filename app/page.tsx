@@ -1,9 +1,9 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
-import { Heart, ChevronDown, X, Mail } from 'lucide-react'
+import { motion } from 'framer-motion'
+import { ChevronDown, Heart, Mail } from 'lucide-react'
 import Image from 'next/image'
+import { useEffect, useRef, useState } from 'react'
 
 import img1 from '../images/1.jpeg'
 import img2 from '../images/2.jpeg'
